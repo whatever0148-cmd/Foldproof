@@ -1,0 +1,179 @@
+1
+00:00:00,175 --> 00:00:01,631
+See that thin line of paper
+
+2
+00:00:01,631 --> 00:00:03,148
+along the heron's wing?
+
+3
+00:00:03,352 --> 00:00:04,825
+It only takes a small shift
+
+4
+00:00:04,825 --> 00:00:06,109
+to open up a gap.
+
+5
+00:00:06,313 --> 00:00:07,865
+This is Foldproof,
+
+6
+00:00:07,865 --> 00:00:09,790
+a screen printing studio
+
+7
+00:00:09,790 --> 00:00:12,025
+for testing a design before a print run.
+
+8
+00:00:12,229 --> 00:00:14,089
+The poster uses two screens,
+
+9
+00:00:14,089 --> 00:00:15,426
+one for vermilion
+
+10
+00:00:15,426 --> 00:00:16,967
+and one for cobalt.
+
+11
+00:00:17,171 --> 00:00:18,713
+I'll drag the red screen
+
+12
+00:00:18,713 --> 00:00:20,198
+five pixels to the left.
+
+13
+00:00:20,402 --> 00:00:22,153
+Now I'll move the blue screen
+
+14
+00:00:22,153 --> 00:00:23,757
+seven pixels to the right.
+
+15
+00:00:23,962 --> 00:00:25,298
+Look closely at the edge
+
+16
+00:00:25,298 --> 00:00:26,835
+where the two colours met.
+
+17
+00:00:27,039 --> 00:00:29,309
+Foldproof checks the two ink masks,
+
+18
+00:00:29,309 --> 00:00:31,012
+pixel by pixel.
+
+19
+00:00:31,216 --> 00:00:33,278
+It counts paper exposed at the seam
+
+20
+00:00:33,278 --> 00:00:35,010
+and ignores the white space
+
+21
+00:00:35,010 --> 00:00:36,654
+in the original design.
+
+22
+00:00:36,858 --> 00:00:38,308
+Let's leave both screens
+
+23
+00:00:38,308 --> 00:00:39,781
+exactly where they are.
+
+24
+00:00:39,986 --> 00:00:41,697
+A trap extends the lighter ink
+
+25
+00:00:41,697 --> 00:00:43,271
+under the darker one.
+
+26
+00:00:43,475 --> 00:00:44,589
+Too much spread
+
+27
+00:00:44,589 --> 00:00:46,295
+adds unnecessary overlap.
+
+28
+00:00:46,500 --> 00:00:48,082
+At eleven pixels,
+
+29
+00:00:48,082 --> 00:00:50,276
+six hundred and forty seven pixels
+
+30
+00:00:50,276 --> 00:00:52,166
+of paper are still exposed.
+
+31
+00:00:52,370 --> 00:00:54,031
+I'll ask Foldproof to find
+
+32
+00:00:54,031 --> 00:00:55,799
+the smallest trap that works.
+
+33
+00:00:56,003 --> 00:00:57,436
+Twelve pixels.
+
+34
+00:00:57,436 --> 00:00:59,488
+The gap count drops to zero.
+
+35
+00:00:59,692 --> 00:01:01,410
+Here's the same edge before,
+
+36
+00:01:01,410 --> 00:01:02,964
+and here it is after.
+
+37
+00:01:03,168 --> 00:01:05,349
+What if the screen slips further?
+
+38
+00:01:05,554 --> 00:01:07,013
+Even the widest trap
+
+39
+00:01:07,013 --> 00:01:08,392
+leaves paper showing.
+
+40
+00:01:08,392 --> 00:01:10,012
+I'd realign the screen.
+
+41
+00:01:10,216 --> 00:01:12,243
+Back at the smaller offset,
+
+42
+00:01:12,243 --> 00:01:14,504
+I'll export the proof as a PNG.
+
+43
+00:01:14,708 --> 00:01:16,557
+This is a digital preview.
+
+44
+00:01:16,557 --> 00:01:18,204
+I'd still check a test print
+
+45
+00:01:18,204 --> 00:01:19,871
+on the actual paper.
